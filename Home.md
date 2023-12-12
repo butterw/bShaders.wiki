@@ -14,27 +14,22 @@ update with updater.bat: change to weekly or daily in settings.xml
 ## Program Options & Properties 
 - mpv command line (mpv.com is used in windows)
 - mpv --version (ex: v0.37.0-85-g566a96f2: mpv-dev commit 566a96f)
-- mpv --list-options: Lists all program options with type, choices/data range and default values. 
+- mpv --list-options: Lists all program options with type, data range / choices and default values. 
 - mpv --scale=help : lists available values for scale option.
 
-### Most options can be set at runtime via R/W properties.
+### Most options can be changed at runtime via R/W properties, ex: via keybindings. 
 - https://mpv.io/manual/master/#properties, mpv --list-properties
-
 
 ## Key bindings (portable_config\input.conf)
 - default keybindings (built-in input.conf): https://github.com/mpv-player/mpv/blob/master/etc/input.conf
 - list default keybindings: mpv --idle --script-opts=stats-bindlist=yes
 - old chart: ![mpbindings.png](https://github.com/mpv-player/random-stuff/blob/master/key_bindings_chart/mpbindings.png)
-- list supported keys: mpv --input-keylist
+- list/name supported keys: mpv --input-keylist
+- test input keys (by pressing them). Lists built-in and current keybindings: display mpv --input-test --force-window --idle
+- stats.lua OSD, page 4: lists current keybindings.
 
-### input.conf Commands: mpv --input-cmdlist 
+### Commands (usable in input.conf): mpv --input-cmdlist 
 
 ## mpv configuration file (portable_config\mpv.conf) + [Profiles]
 - doc example: https://github.com/mpv-player/mpv/blob/master/etc/mpv.conf
 - built-in profiles:https://github.com/mpv-player/mpv/blob/master/etc/builtin.conf
- 
-
-
-
-
-
