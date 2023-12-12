@@ -1,4 +1,4 @@
-# Mpv 
+# Mpv portable_config for shaders, custom OSD. 
 ## mpv-dev: https://github.com/mpv-player/mpv
 - release notes: https://github.com/mpv-player/mpv/releases
 - https://github.com/mpv-player/mpv/blob/master/DOCS/interface-changes.rst
@@ -11,8 +11,8 @@ update with updater.bat: change to weekly or daily in settings.xml
 - https://sourceforge.net/projects/mpv-player-windows/files/64bit/ (weekly)
 - releases: https://sourceforge.net/projects/mpv-player-windows/files/release/
 
-## Program Options & Properties 
-- mpv command line (mpv.com is used in windows)
+## Program Options & Properties
+- mpv command line (mpv.com is used in windows) options. They can also be set in configuration file mpv.conf.
 - mpv --version (ex: v0.37.0-85-g566a96f2: mpv-dev commit 566a96f)
 - mpv --list-options: Lists all program options with type, data range / choices and default values. 
 - mpv --scale=help : lists available values for scale option.
@@ -26,10 +26,10 @@ update with updater.bat: change to weekly or daily in settings.xml
 - old chart: ![mpbindings.png](https://github.com/mpv-player/random-stuff/blob/master/key_bindings_chart/mpbindings.png)
 - list/name supported keys: mpv --input-keylist
 - test input keys (by pressing them). Lists built-in and current keybindings: display mpv --input-test --force-window --idle
-- stats.lua OSD, page 4: lists current keybindings.
+- built-in script stats.lua OSD, page 4: lists current keybindings.
 
 ### Commands (usable in input.conf): mpv --input-cmdlist 
 
 ## mpv configuration file (portable_config\mpv.conf) + [Profiles]
-- doc example: https://github.com/mpv-player/mpv/blob/master/etc/mpv.conf
+- documented example: https://github.com/mpv-player/mpv/blob/master/etc/mpv.conf
 - built-in profiles:https://github.com/mpv-player/mpv/blob/master/etc/builtin.conf
