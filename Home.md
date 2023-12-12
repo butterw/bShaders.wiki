@@ -22,7 +22,7 @@ update with updater.bat: change to weekly or daily in settings.xml
 
 ## Key bindings (portable_config\input.conf)
 - default keybindings (built-in input.conf): https://github.com/mpv-player/mpv/blob/master/etc/input.conf
-- list default keybindings: mpv --idle --script-opts=stats-bindlist=yes
+- list default keybindings: mpv --idle --script-opts=stats-bindlist=200
 - old chart: ![mpbindings.png](https://github.com/mpv-player/random-stuff/blob/master/key_bindings_chart/mpbindings.png)
 - list/name supported keys: mpv --input-keylist
 - test input keys (by pressing them). Lists built-in and current keybindings: display mpv --input-test --force-window --idle
