@@ -1,4 +1,4 @@
-# Mpv portable_config for shaders and custom OSD 
+# Mpv portable_config for shaders and custom OSD
 
 ## mpv-dev: https://github.com/mpv-player/mpv
 - release notes: https://github.com/mpv-player/mpv/releases
@@ -32,7 +32,7 @@ update with updater.bat: change to weekly or daily in settings.xml
 - default keybindings (built-in input.conf): https://github.com/mpv-player/mpv/blob/master/etc/input.conf
 - list default keybindings: mpv --idle --script-opts=stats-bindlist=200
 - old chart: ![mpbindings.png](https://github.com/mpv-player/random-stuff/blob/master/key_bindings_chart/mpbindings.png)
-- built-in script stats.lua OSD, page 4: lists current keybindings.
+- built-in script stats.lua OSD, page 4: lists active keybindings.
 
 ### Keys
 - list/name supported keys: mpv --input-keylist
