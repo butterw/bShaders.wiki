@@ -1,5 +1,3 @@
-# Mpv portable_config for shaders and custom OSD
-
 ## mpv-dev: https://github.com/mpv-player/mpv
 - release notes: https://github.com/mpv-player/mpv/releases
 - https://github.com/mpv-player/mpv/blob/master/DOCS/interface-changes.rst
