@@ -1,4 +1,5 @@
-# Mpv portable_config for shaders, custom OSD. 
+# Mpv portable_config for shaders and custom OSD 
+
 ## mpv-dev: https://github.com/mpv-player/mpv
 - release notes: https://github.com/mpv-player/mpv/releases
 - https://github.com/mpv-player/mpv/blob/master/DOCS/interface-changes.rst
@@ -12,24 +13,34 @@ update with updater.bat: change to weekly or daily in settings.xml
 - releases: https://sourceforge.net/projects/mpv-player-windows/files/release/
 
 ## Program Options & Properties
-- mpv command line (mpv.com is used in windows) options. They can also be set in configuration file mpv.conf.
-- mpv --version (ex: v0.37.0-85-g566a96f2: mpv-dev commit 566a96f)
-- mpv --list-options: Lists all program options with type, data range / choices and default values. 
-- mpv --scale=help : lists available values for scale option.
+- options can also be set in configuration file mpv.conf.
+- options set at the mpv command line (mpv.com is used in windows) have higher priority.
+- mpv --version (ex: v0.37.0-85-g566a96f2, mpv github commit 566a96f)
+- mpv --list-options : lists all program options with type, data range / choices and default values. 
+- mpv --scale=help   : lists available values for scale option.
 
 ### Most options can be changed at runtime via R/W properties, ex: via keybindings. 
 - https://mpv.io/manual/master/#properties, mpv --list-properties
+- Some properties are read-only.
+- Property values can be displayed on screen or used by scripts.
 
-## Key bindings (portable_config\input.conf)
+### Commands: mpv --input-cmdlist
+- directly usable in input.conf, can also be called via scripts.
+
+## Key bindings (in portable_config\input.conf)
+- KEY command1; command2 #comment
 - default keybindings (built-in input.conf): https://github.com/mpv-player/mpv/blob/master/etc/input.conf
 - list default keybindings: mpv --idle --script-opts=stats-bindlist=200
 - old chart: ![mpbindings.png](https://github.com/mpv-player/random-stuff/blob/master/key_bindings_chart/mpbindings.png)
-- list/name supported keys: mpv --input-keylist
-- test input keys (by pressing them). Lists built-in and current keybindings: display mpv --input-test --force-window --idle
 - built-in script stats.lua OSD, page 4: lists current keybindings.
 
-### Commands (usable in input.conf): mpv --input-cmdlist 
+### Keys
+- list/name supported keys: mpv --input-keylist
+- test input keys (by pressing them). Lists built-in and current keybindings: display mpv --input-test --force-window --idle
 
-## mpv configuration file (portable_config\mpv.conf) + [Profiles]
+## mpv configuration file (portable_config\mpv.conf) 
 - documented example: https://github.com/mpv-player/mpv/blob/master/etc/mpv.conf
-- built-in profiles:https://github.com/mpv-player/mpv/blob/master/etc/builtin.conf
+
+### [Profiles] can be defined in mpv.conf
+- [Default] profile runs by default.
+- built-in profiles: https://github.com/mpv-player/mpv/blob/master/etc/builtin.conf
