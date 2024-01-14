@@ -25,6 +25,7 @@
 - Manually load scripts: `--scripts=debug.dll;file2.lua;...`
 
 ### Script-opts 
+- ex: script-opts/btime.conf, ! syntax (filename and inside the conf file) 
 - Override script parameter values: `--script-opts=key1=value1,key2=value2,...`
 - `script-opts-append=key1=value1,key2=value2`
-- input command: cycle-values script-opts key1=value1 
+- input command: cycle-values script-opts key1=value1
