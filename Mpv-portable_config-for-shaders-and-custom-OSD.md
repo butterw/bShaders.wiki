@@ -47,7 +47,3 @@ ex: mpv-x86_64-v3-20231211-git-566a96f.7z (v3 requires avx2)
 
 ## Mpv configuration file (portable_config\mpv.conf) 
 - documented example: https://github.com/mpv-player/mpv/blob/master/etc/mpv.conf
-
-### [Profiles] can be defined in mpv.conf
-- `[Default]` profile runs by default.
-- built-in profiles: https://github.com/mpv-player/mpv/blob/master/etc/builtin.conf
