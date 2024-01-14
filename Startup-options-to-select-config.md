@@ -22,5 +22,9 @@
 
 ### Scripts
 - Disable auto-loading scripts from the scripts folder: `--no-load-scripts`
-- Manually load scripts: `--scripts=debug.dll;file2.lua;...` 
+- Manually load scripts: `--scripts=debug.dll;file2.lua;...`
+
+### Script-opts 
 - Override script parameter values: `--script-opts=key1=value1,key2=value2,...`
+- `script-opts-append=key1=value1,key2=value2`
+- input command: cycle-values script-opts key1=value1 
